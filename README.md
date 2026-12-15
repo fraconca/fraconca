@@ -38,7 +38,7 @@ with tests, changelogs and documented trade-offs.
 |---|---|---|
 | [ai-ragjus](https://github.com/fraconca/ai-ragjus) | Local-first RAG over legal documents, running on Ollama | Shell, SQLite vectors |
 | [ai-ready-context-template-engine](https://github.com/fraconca/ai-ready-context-template-engine) | Workspace scaffolding that makes any repo readable by AI coding agents | Shell |
-| [visual-diff-ai-reporter-extension](https://github.com/fraconca/visual-diff-ai-reporter-extension) | Chrome MV3 extension that captures visual diffs and reports them for AI review | JavaScript |
+| [ext-visual-diff-ai-reporter](https://github.com/fraconca/ext-visual-diff-ai-reporter) | Chrome MV3 extension that turns any page into a visual editing canvas and exports the exact before/after diff as Markdown for an AI coding agent | JavaScript |
 | [scanit-web-check](https://github.com/fraconca/scanit-web-check) | Public security posture checker: headers, cookies, TLS, SPF/DMARC | Go |
 | [semver-changelog-check](https://github.com/fraconca/semver-changelog-check) | Semantic Versioning and Keep a Changelog validator with next-version suggestion | Go |
 
@@ -51,6 +51,7 @@ annoying problem well. All Manifest V3, all local, no telemetry.
 |---|---|
 | [ext-whois-check](https://github.com/fraconca/ext-whois-check) | WHOIS/RDAP lookup for the current tab or any domain via right-click, with Registro.br, Verisign and IANA support, privacy (LGPD/GDPR) detection and free-domain alerts |
 | [ext-tab-saver](https://github.com/fraconca/ext-tab-saver) | Exports every open tab to a CSV and reopens them later from that file, deduped, in four languages, no cloud sync needed |
+| [ext-visual-diff-ai-reporter](https://github.com/fraconca/ext-visual-diff-ai-reporter) | Edit text, typography, colours and spacing on any live page, then export the before/after diff as Markdown or a printable A4 report for an AI coding agent |
 | [ext-3d-model-hunter](https://github.com/fraconca/ext-3d-model-hunter) | Detects 3D models (GLB, glTF, OBJ, FBX) loaded by any page and downloads them in one click, textures included, packaged as a zip |
 
 ## How I work
