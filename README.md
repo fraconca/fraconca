@@ -10,7 +10,7 @@ with tests, changelogs and documented trade-offs.
 - **[WITTK](https://wittk.work)** — e-commerce development: apps and themes
   for Shopify, WooCommerce, Loja Integrada and Nuvemshop, including
   "no back-end" Shopify apps for Brazilian and global merchants.
-- **HiConvert** — ultrafast sites with Astro and Remix, lightweight themes
+- **[HiConvert](https://hiconvert.com.br)** — ultrafast sites with Astro and Remix, lightweight themes
   and WordPress plugins that solve real client pain points, plus web
   services and recurring traffic management.
 - **[SCANNIT](https://scanit.com.br)** — cybersecurity applications,
@@ -47,7 +47,7 @@ WordPress (plugins) · Shell · RAG and local LLMs (Ollama)
 ## Contact
 
 - LinkedIn: [Flávio Conca](https://www.linkedin.com/in/flavio-conca)
-- Companies: [wittk.work](https://wittk.work) · [scanit.com.br](https://scanit.com.br)
+- Companies: [wittk.work](https://wittk.work) · [hiconvert.com.br](https://hiconvert.com.br) · [scanit.com.br](https://scanit.com.br)
 
 Interested in conversations about CTO and Head of Engineering roles where
 e-commerce, security and applied AI meet.
