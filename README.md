@@ -7,7 +7,7 @@ with tests, changelogs and documented trade-offs.
 
 ## Companies & products
 
-- **[WITTK](https://wittk.work)**: e-commerce development: apps and themes
+- **[WITTK](https://wittk.work)** : e-commerce development: apps and themes
   for Shopify, WooCommerce, Loja Integrada and Nuvemshop, including
   "no back-end" Shopify apps for Brazilian and global merchants.
 - **[HiConvert](https://hiconvert.com.br**: ultrafast sites with Astro and Remix, lightweight themes
