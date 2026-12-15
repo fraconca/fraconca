@@ -23,6 +23,10 @@ with tests, changelogs and documented trade-offs.
 - **[Leadomatic](https://www.leadomatic.com.br)** — lead capture, qualification and segmentation for
   marketing campaigns, as a Chrome extension connected to the Apollo API,
   so leads arrive enriched and scored instead of as a raw form table.
+- **[RecorreAI](https://recorreaai.com.br)** — platform where a driver
+  scans a traffic ticket, AI reads the infraction, scores the chances of
+  a successful appeal in first or second instance, and drafts the defense
+  from the ticket plus details the client provides.
 
 ## Public projects
 
