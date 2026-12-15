@@ -54,6 +54,8 @@ annoying problem well. All Manifest V3, all local, no telemetry.
 | [ext-visual-diff-ai-reporter](https://github.com/fraconca/ext-visual-diff-ai-reporter) | Edit text, typography, colours and spacing on any live page, then export the before/after diff as Markdown or a printable A4 report for an AI coding agent |
 | [ext-3d-model-hunter](https://github.com/fraconca/ext-3d-model-hunter) | Detects 3D models (GLB, glTF, OBJ, FBX) loaded by any page and downloads them in one click, textures included, packaged as a zip |
 
+| [ext-auto-page-refresher](https://github.com/fraconca/ext-auto-page-refresher) | Auto-refreshes tabs on custom intervals or presets, keeps timers alive in the background, and stops with a visual and sound alert when a page errors |
+
 ## How I work
 
 - Small, reviewable pull requests with tests and a written rationale:
