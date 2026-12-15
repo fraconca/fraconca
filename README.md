@@ -5,7 +5,7 @@ engineering products. Most of my production work lives in private company
 repositories; the public projects below are where I build in the open,
 with tests, changelogs and documented trade-offs.
 
-## Companies
+## Companies & products
 
 - **[WITTK](https://wittk.work)** — e-commerce development: apps and themes
   for Shopify, WooCommerce, Loja Integrada and Nuvemshop, including
