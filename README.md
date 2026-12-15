@@ -27,6 +27,10 @@ with tests, changelogs and documented trade-offs.
   scans a traffic ticket, AI reads the infraction, scores the chances of
   a successful appeal in first or second instance, and drafts the defense
   from the ticket plus details the client provides.
+- **[Generathor](https://generathor.com.br)** — free utilities that run
+  locally in the browser with WebAssembly: QR codes, password and barcode
+  generators, hashes and MD5, Google Ads copy that feeds Leadomatic, and
+  more, with nothing leaving the visitor's machine.
 
 ## Public projects
 
