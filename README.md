@@ -1,6 +1,53 @@
-- 👋 Hi, I’m @fraconca
+# Flávio Conca
 
-<!---
-fraconca/fraconca is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Technology director / CTO building e-commerce, security and AI-assisted
+engineering products. Most of my production work lives in private company
+repositories; the public projects below are where I build in the open,
+with tests, changelogs and documented trade-offs.
+
+## Companies
+
+- **[WITTK](https://wittk.work)** — e-commerce development: apps and themes
+  for Shopify, WooCommerce, Loja Integrada and Nuvemshop, including
+  "no back-end" Shopify apps for Brazilian and global merchants.
+- **HiConvert** — ultrafast sites with Astro and Remix, lightweight themes
+  and WordPress plugins that solve real client pain points, plus web
+  services and recurring traffic management.
+- **[SCANNIT](https://scanit.com.br)** — cybersecurity applications,
+  network security, monitoring and defense of servers and networks.
+
+## Public projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [ai-ragjus](https://github.com/fraconca/ai-ragjus) | Local-first RAG over legal documents, running on Ollama | Shell, SQLite vectors |
+| [ai-ready-context-template-engine](https://github.com/fraconca/ai-ready-context-template-engine) | Workspace scaffolding that makes any repo readable by AI coding agents | Shell |
+| [visual-diff-ai-reporter-extension](https://github.com/fraconca/visual-diff-ai-reporter-extension) | Chrome MV3 extension that captures visual diffs and reports them for AI review | JavaScript |
+| [scanit-web-check](https://github.com/fraconca/scanit-web-check) | Public security posture checker: headers, cookies, TLS, SPF/DMARC | Go |
+| [semver-changelog-check](https://github.com/fraconca/semver-changelog-check) | Semantic Versioning and Keep a Changelog validator with next-version suggestion | Go |
+
+## How I work
+
+- Small, reviewable pull requests with tests and a written rationale:
+  context, decision, trade-offs.
+- Semantic Versioning, Keep a Changelog and ISO 8601 dates everywhere.
+  I am writing a book about exactly that.
+- Security and performance as product features, not afterthoughts:
+  headers, cookie flags, TLS and DNS hygiene on one side; ultrafast,
+  lightweight storefronts on the other.
+- AI-assisted development with deterministic context (`AGENTS.md`,
+  `.ai/`), so agents follow architecture instead of guessing it.
+
+## Stack
+
+Go (CLIs and security tooling) · JavaScript/TypeScript (Node.js, React,
+Remix, Astro, Expo, Chrome extensions) · Shopify (Liquid, apps, themes) ·
+WordPress (plugins) · Shell · RAG and local LLMs (Ollama)
+
+## Contact
+
+- LinkedIn: [Flávio Conca](https://www.linkedin.com/in/flavio-conca)
+- Companies: [wittk.work](https://wittk.work) · [scanit.com.br](https://scanit.com.br)
+
+Interested in conversations about CTO and Head of Engineering roles where
+e-commerce, security and applied AI meet.
