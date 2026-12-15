@@ -7,27 +7,27 @@ with tests, changelogs and documented trade-offs.
 
 ## Companies & products
 
-- **[WITTK](https://wittk.work)** e-commerce development: apps and themes
+- **[WITTK](https://wittk.work)** — e-commerce development: apps and themes
   for Shopify, WooCommerce, Loja Integrada and Nuvemshop, including
   "no back-end" Shopify apps for Brazilian and global merchants.
-- **[HiConvert](https://hiconvert.com.br)** ultrafast sites with Astro and Remix, lightweight themes
+- **[HiConvert](https://hiconvert.com.br)** — ultrafast sites with Astro and Remix, lightweight themes
   and WordPress plugins that solve real client pain points, plus web
   services and recurring traffic management.
-- **[SCANNIT](https://scanit.com.br)** cybersecurity applications,
+- **[SCANNIT](https://scanit.com.br)** — cybersecurity applications,
   network security, monitoring and defense of servers and networks.
-- **[AnyTalk](https://anytalk.com.br)** WordPress chat plugin with visual conversation flows that
+- **[AnyTalk](https://anytalk.com.br)** — WordPress chat plugin with visual conversation flows that
   answer in text and WhatsApp-style voice messages. FAQ answers are
   pre-rendered to audio with the Fish Audio API, and the visitor's name is
   spliced in front at runtime, so a prepared answer feels recorded on
   the spot.
-- **[Leadomatic](https://www.leadomatic.com.br)** lead capture, qualification and segmentation for
+- **[Leadomatic](https://www.leadomatic.com.br)** — lead capture, qualification and segmentation for
   marketing campaigns, as a Chrome extension connected to the Apollo API,
   so leads arrive enriched and scored instead of as a raw form table.
-- **[RecorreAI](https://recorreaai.com.br)** platform where a driver
+- **[RecorreAI](https://recorreaai.com.br)** — platform where a driver
   scans a traffic ticket, AI reads the infraction, scores the chances of
   a successful appeal in first or second instance, and drafts the defense
   from the ticket plus details the client provides.
-- **[Generathor](https://generathor.com.br)** free utilities that run
+- **[Generathor](https://generathor.com.br)** — free utilities that run
   locally in the browser with WebAssembly: QR codes, password and barcode
   generators, hashes and MD5, Google Ads copy that feeds Leadomatic, and
   more, with nothing leaving the visitor's machine.
@@ -41,6 +41,17 @@ with tests, changelogs and documented trade-offs.
 | [visual-diff-ai-reporter-extension](https://github.com/fraconca/visual-diff-ai-reporter-extension) | Chrome MV3 extension that captures visual diffs and reports them for AI review | JavaScript |
 | [scanit-web-check](https://github.com/fraconca/scanit-web-check) | Public security posture checker: headers, cookies, TLS, SPF/DMARC | Go |
 | [semver-changelog-check](https://github.com/fraconca/semver-changelog-check) | Semantic Versioning and Keep a Changelog validator with next-version suggestion | Go |
+
+## Utils
+
+Small Chrome extensions I publish for the community, each solving one
+annoying problem well. All Manifest V3, all local, no telemetry.
+
+| Extension | What it does |
+|---|---|
+| [ext-whois-check](https://github.com/fraconca/ext-whois-check) | WHOIS/RDAP lookup for the current tab or any domain via right-click, with Registro.br, Verisign and IANA support, privacy (LGPD/GDPR) detection and free-domain alerts |
+| [ext-tab-saver](https://github.com/fraconca/ext-tab-saver) | Exports every open tab to a CSV and reopens them later from that file, deduped, in four languages, no cloud sync needed |
+| [ext-3d-model-hunter](https://github.com/fraconca/ext-3d-model-hunter) | Detects 3D models (GLB, glTF, OBJ, FBX) loaded by any page and downloads them in one click, textures included, packaged as a zip |
 
 ## How I work
 
