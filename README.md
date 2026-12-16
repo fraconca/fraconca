@@ -41,6 +41,7 @@ with tests, changelogs and documented trade-offs.
 | [ext-visual-diff-ai-reporter](https://github.com/fraconca/ext-visual-diff-ai-reporter) | Chrome MV3 extension that turns any page into a visual editing canvas and exports the exact before/after diff as Markdown for an AI coding agent | JavaScript |
 | [scanit-web-check](https://github.com/fraconca/scanit-web-check) | Public security posture checker: headers, cookies, TLS, SPF/DMARC | Go |
 | [semver-changelog-check](https://github.com/fraconca/semver-changelog-check) | Semantic Versioning and Keep a Changelog validator with next-version suggestion | Go |
+| [drawnix-open-whiteboard](https://github.com/fraconca/drawnix-open-whiteboard) | Open whiteboard with mind maps, flowcharts and freehand drawing, fork of Drawnix with my own improvements | React, Nx |
 
 ## Utils
 
