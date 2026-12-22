@@ -9,7 +9,7 @@ with tests, changelogs and documented trade-offs.
   <br>
   <img align="center" alt="fraconca-js" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg"/>
   <img align="center" alt="fraconca-react" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg"/>
-  <img align="center" alt="fraconca-next" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg"/>
+  <img align="center" alt="fraconca-next" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg"/>
   <img align="center" alt="fraconca-Astro" height="50" width="50" src="https://devicons.io/devicons/icons/astro-icon.svg"/>
   <img align="center" alt="fraconca-html" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg"/>
   <img align="center" alt="fraconca-CSS" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg"/>
@@ -18,11 +18,9 @@ with tests, changelogs and documented trade-offs.
   <img align="center" alt="fraconca-python" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"/>
   <img align="center" alt="fraconca-go" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg"/>
   <img align="center" alt="fraconca-figma" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg"/> 
-<img align="center" alt="fraconca-figma" height="50" width="50" src="https://devicons.io/devicons/icons/airtable.svg"/> 
+<img align="center" alt="fraconca-airtable" height="50" width="50" src="https://devicons.io/devicons/icons/airtable.svg"/> 
   
 </div>
-          
-##
 
 <div> 
   <a href="https://www.linkedin.com/in/flavio-conca/" target="_blank">
@@ -64,7 +62,7 @@ with tests, changelogs and documented trade-offs.
 | [ai-ragjus](https://github.com/fraconca/ai-ragjus) | Local-first RAG over legal documents, running on Ollama | Shell, SQLite vectors |
 | [ai-ready-context-template-engine](https://github.com/fraconca/ai-ready-context-template-engine) | Workspace scaffolding that makes any repo readable by AI coding agents | Shell |
 | [ext-visual-diff-ai-reporter](https://github.com/fraconca/ext-visual-diff-ai-reporter) | Chrome MV3 extension that turns any page into a visual editing canvas and exports the exact before/after diff as Markdown for an AI coding agent | JavaScript |
-| [scanit-web-check](https://github.com/fraconca/scanit-web-check) | Public security posture checker: headers, cookies, TLS, SPF/DMARC | Go |
+| [scanit-web-check](https://github.com/scanitsec/webcheck) | Public security posture checker: headers, cookies, TLS, SPF/DMARC | Go |
 | [semver-changelog-check](https://github.com/fraconca/semver-changelog-check) | Semantic Versioning and Keep a Changelog validator with next-version suggestion | Go |
 | [lousa](https://lousa.space) ([repo](https://github.com/fraconca/lousa-space-opensource)) | Brazilian Portuguese open whiteboard with mind maps, flowcharts and freehand drawing, fork of Drawnix with pt-BR templates, installable PWA and offline use | React, Nx |
 
