@@ -5,7 +5,7 @@ engineering products. Most of my production work lives in private company
 repositories; the public projects below are where I build in the open,
 with tests, changelogs and documented trade-offs.
 
-<div style="display: inline_block">
+<div style="display: inline_block; margin: 10; ">
   <br>
   <img align="center" alt="fraconca-js" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg"/>
   <img align="center" alt="fraconca-react" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg"/>
