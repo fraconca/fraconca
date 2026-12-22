@@ -76,20 +76,6 @@ annoying problem well. All Manifest V3, all local, no telemetry.
 
 ## Stack
 
-Go (CLIs and security tooling) · JavaScript/TypeScript (Node.js, React,
-Remix, Astro, Expo, Chrome extensions) · Shopify (Liquid, apps, themes) ·
-WordPress (plugins) · Shell · RAG and local LLMs (Ollama)
-
-## Contact
-
-- LinkedIn: [Flávio Conca](https://www.linkedin.com/in/flavio-conca)
-- Companies: [wittk.work](https://wittk.work) · [hiconvert.com.br](https://hiconvert.com.br) · [scanit.com.br](https://scanit.com.br)
-
-Interested in conversations about CTO and Head of Engineering roles where
-e-commerce, security and applied AI meet.
-
-## Technologies
-
 **Languages**<br>
 <img align="center" alt="JavaScript" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/javascript.svg"/>
 <img align="center" alt="CSS3" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/css-3.svg"/>
@@ -102,6 +88,7 @@ e-commerce, security and applied AI meet.
 <img align="center" alt="React" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/react.svg"/>
 <img align="center" alt="Next.js" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/nextjs-icon.svg"/>
 <img align="center" alt="Astro" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/astro-icon.svg"/>
+<img align="center" alt="Remix" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/remix.svg"/>
 <img align="center" alt="Tailwind CSS" height="40" width="40" hspace="10" vspace="6" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg"/>
 <img align="center" alt="Ionic" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/ionic-icon.svg"/>
 <img align="center" alt="Cordova" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/cordova.svg"/>
@@ -144,3 +131,16 @@ e-commerce, security and applied AI meet.
 <img align="center" alt="ngrok" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/ngrok.svg"/>
 <img align="center" alt="Datadog" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/datadog-icon.svg"/>
 <img align="center" alt="Snyk" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/snyk.svg"/>
+
+**E-commerce & CMS**<br>
+<img align="center" alt="Shopify" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/shopify.svg"/>
+<img align="center" alt="WordPress" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/wordpress-icon.svg"/>
+
+## Contact
+
+- LinkedIn: [Flávio Conca](https://www.linkedin.com/in/flavio-conca)
+- Companies: [wittk.work](https://wittk.work) · [hiconvert.com.br](https://hiconvert.com.br) · [scanit.com.br](https://scanit.com.br)
+
+Interested in conversations about CTO and Head of Engineering roles where
+e-commerce, security and applied AI meet.
+
