@@ -76,7 +76,7 @@ annoying problem well. All Manifest V3, all local, no telemetry.
 
 ## Stack
 
-**Languages**<br>
+**Languages**<br><br>
 <img align="center" alt="JavaScript" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/javascript.svg"/>
 <img align="center" alt="CSS3" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/css-3.svg"/>
 <img align="center" alt="HTML5" height="40" width="40" hspace="10" vspace="6" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg"/>
@@ -84,7 +84,7 @@ annoying problem well. All Manifest V3, all local, no telemetry.
 <img align="center" alt="Go" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/go.svg"/>
 <img align="center" alt="PHP" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/php.svg"/>
 
-**Frontend & mobile**<br>
+**Frontend & mobile**<br><br>
 <img align="center" alt="React" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/react.svg"/>
 <img align="center" alt="Next.js" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/nextjs-icon.svg"/>
 <img align="center" alt="Astro" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/astro-icon.svg"/>
@@ -99,7 +99,7 @@ annoying problem well. All Manifest V3, all local, no telemetry.
 <img align="center" alt="Axios" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/axios.svg"/>
 <img align="center" alt="Socket.io" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/socketio.svg"/>
 
-**Backend & APIs**<br>
+**Backend & APIs**<br><br>
 <img align="center" alt="Node.js" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/nodejs-icon.svg"/>
 <img align="center" alt="Flask" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/flask.svg"/>
 <img align="center" alt="Symfony" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/symfony.svg"/>
@@ -107,7 +107,7 @@ annoying problem well. All Manifest V3, all local, no telemetry.
 <img align="center" alt="JWT" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/jwt-icon.svg"/>
 <img align="center" alt="Swagger" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/swagger.svg"/>
 
-**Databases**<br>
+**Databases**<br><br>
 <img align="center" alt="PostgreSQL" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/postgresql.svg"/>
 <img align="center" alt="MySQL" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/mysql.svg"/>
 <img align="center" alt="MongoDB" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/mongodb.svg"/>
@@ -119,7 +119,7 @@ annoying problem well. All Manifest V3, all local, no telemetry.
 <img align="center" alt="Derby" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/derby.svg"/>
 <img align="center" alt="Firebase" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/firebase-icon.svg"/>
 
-**Cloud & infrastructure**<br>
+**Cloud & infrastructure**<br><br>
 <img align="center" alt="AWS" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/aws.svg"/>
 <img align="center" alt="Linode" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/linode.svg"/>
 <img align="center" alt="Fly.io" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/fly-icon.svg"/>
@@ -132,13 +132,14 @@ annoying problem well. All Manifest V3, all local, no telemetry.
 <img align="center" alt="Datadog" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/datadog-icon.svg"/>
 <img align="center" alt="Snyk" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/snyk.svg"/>
 
-**Browser extensions**<br>
+**Browser extensions**<br><br>
 <img align="center" alt="Chrome Web Store" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/chrome-web-store.svg"/>
 
-**E-commerce & CMS**<br>
+**E-commerce & CMS**<br><br>
 <img align="center" alt="Shopify" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/shopify.svg"/>
 <img align="center" alt="WordPress" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/wordpress-icon.svg"/>
 <img align="center" alt="WooCommerce" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/woocommerce-icon.svg"/>
+<br><br>
 
 ## Contact
 
