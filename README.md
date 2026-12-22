@@ -141,11 +141,3 @@ annoying problem well. All Manifest V3, all local, no telemetry.
 <img align="center" alt="WooCommerce" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/woocommerce-icon.svg"/>
 <br><br>
 
-## Contact
-
-- LinkedIn: [Flávio Conca](https://www.linkedin.com/in/flavio-conca)
-- Companies: [wittk.work](https://wittk.work) · [hiconvert.com.br](https://hiconvert.com.br) · [scanit.com.br](https://scanit.com.br)
-
-Interested in conversations about CTO and Head of Engineering roles where
-e-commerce, security and applied AI meet.
-
