@@ -5,22 +5,80 @@ engineering products. Most of my production work lives in private company
 repositories; the public projects below are where I build in the open,
 with tests, changelogs and documented trade-offs.
 
-<div style="display: inline_block; margin: 10; ">
-  <br>
-  <img align="center" alt="fraconca-js" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg"/>
-  <img align="center" alt="fraconca-react" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg"/>
-  <img align="center" alt="fraconca-next" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg"/>
-  <img align="center" alt="fraconca-Astro" height="50" width="50" src="https://devicons.io/devicons/icons/astro-icon.svg"/>
-  <img align="center" alt="fraconca-html" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg"/>
-  <img align="center" alt="fraconca-CSS" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg"/>
-  <img align="center" alt="fraconca-tailwind" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg"/>
-  <img align="center" alt="fraconca-node" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg"/>
-  <img align="center" alt="fraconca-python" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"/>
-  <img align="center" alt="fraconca-go" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg"/>
-  <img align="center" alt="fraconca-figma" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg"/> 
-<img align="center" alt="fraconca-airtable" height="50" width="50" src="https://devicons.io/devicons/icons/airtable.svg"/> 
-  
-</div>
+**Languages**<br>
+<img align="center" alt="javascript" title="javascript" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/javascript.svg"/>
+<img align="center" alt="css-3" title="css-3" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/css-3.svg"/>
+<img align="center" alt="html5" title="html5" height="40" width="40" hspace="10" vspace="6" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg"/>
+<img align="center" alt="python" title="python" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/python.svg"/>
+<img align="center" alt="go" title="go" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/go.svg"/>
+<img align="center" alt="php" title="php" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/php.svg"/>
+
+**Frontend & mobile**<br>
+<img align="center" alt="react" title="react" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/react.svg"/>
+<img align="center" alt="nextjs-icon" title="nextjs-icon" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/nextjs-icon.svg"/>
+<img align="center" alt="astro-icon" title="astro-icon" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/astro-icon.svg"/>
+<img align="center" alt="tailwindcss" title="tailwindcss" height="40" width="40" hspace="10" vspace="6" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg"/>
+<img align="center" alt="ionic-icon" title="ionic-icon" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/ionic-icon.svg"/>
+<img align="center" alt="cordova" title="cordova" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/cordova.svg"/>
+<img align="center" alt="expo-icon" title="expo-icon" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/expo-icon.svg"/>
+<img align="center" alt="handlebars" title="handlebars" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/handlebars.svg"/>
+<img align="center" alt="p5js" title="p5js" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/p5js.svg"/>
+<img align="center" alt="sencha" title="sencha" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/sencha.svg"/>
+<img align="center" alt="axios" title="axios" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/axios.svg"/>
+<img align="center" alt="socketio" title="socketio" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/socketio.svg"/>
+
+**Backend & APIs**<br>
+<img align="center" alt="nodejs-icon" title="nodejs-icon" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/nodejs-icon.svg"/>
+<img align="center" alt="flask" title="flask" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/flask.svg"/>
+<img align="center" alt="symfony" title="symfony" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/symfony.svg"/>
+<img align="center" alt="composer" title="composer" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/composer.svg"/>
+<img align="center" alt="jwt-icon" title="jwt-icon" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/jwt-icon.svg"/>
+<img align="center" alt="swagger" title="swagger" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/swagger.svg"/>
+
+**Databases**<br>
+<img align="center" alt="postgresql" title="postgresql" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/postgresql.svg"/>
+<img align="center" alt="mysql" title="mysql" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/mysql.svg"/>
+<img align="center" alt="mongodb" title="mongodb" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/mongodb.svg"/>
+<img align="center" alt="redis-icon" title="redis-icon" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/redis-icon.svg"/>
+<img align="center" alt="sqlite" title="sqlite" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/sqlite.svg"/>
+<img align="center" alt="couchdb-icon" title="couchdb-icon" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/couchdb-icon.svg"/>
+<img align="center" alt="couchbase" title="couchbase" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/couchbase.svg"/>
+<img align="center" alt="pouchdb" title="pouchdb" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/pouchdb.svg"/>
+<img align="center" alt="derby" title="derby" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/derby.svg"/>
+<img align="center" alt="firebase-icon" title="firebase-icon" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/firebase-icon.svg"/>
+
+**Cloud & infrastructure**<br>
+<img align="center" alt="aws" title="aws" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/aws.svg"/>
+<img align="center" alt="linode" title="linode" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/linode.svg"/>
+<img align="center" alt="fly-icon" title="fly-icon" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/fly-icon.svg"/>
+<img align="center" alt="vercel" title="vercel" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/vercel.svg"/>
+<img align="center" alt="cloudflare-icon" title="cloudflare-icon" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/cloudflare-icon.svg"/>
+<img align="center" alt="akamai" title="akamai" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/akamai.svg"/>
+<img align="center" alt="docker-icon" title="docker-icon" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/docker-icon.svg"/>
+<img align="center" alt="cpanel" title="cpanel" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/cpanel.svg"/>
+<img align="center" alt="ngrok" title="ngrok" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/ngrok.svg"/>
+<img align="center" alt="datadog-icon" title="datadog-icon" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/datadog-icon.svg"/>
+<img align="center" alt="snyk" title="snyk" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/snyk.svg"/>
+
+**AI**<br>
+<img align="center" alt="claude-code" title="claude-code" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/claude-code.svg"/>
+<img align="center" alt="google-antigravity-icon" title="google-antigravity-icon" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/google-antigravity-icon.svg"/>
+<img align="center" alt="cohere-icon" title="cohere-icon" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/cohere-icon.svg"/>
+<img align="center" alt="groq" title="groq" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/groq.svg"/>
+<img align="center" alt="hugging-face-icon" title="hugging-face-icon" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/hugging-face-icon.svg"/>
+<img align="center" alt="llamaindex-icon" title="llamaindex-icon" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/llamaindex-icon.svg"/>
+<img align="center" alt="ollama-icon" title="ollama-icon" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/ollama-icon.svg"/>
+<img align="center" alt="fish-audio-icon" title="fish-audio-icon" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/fish-audio-icon.svg"/>
+
+**Platforms & tools**<br>
+<img align="center" alt="shopify" title="shopify" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/shopify.svg"/>
+<img align="center" alt="figma" title="figma" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/figma.svg"/>
+<img align="center" alt="contentful" title="contentful" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/contentful.svg"/>
+<img align="center" alt="airtable" title="airtable" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/airtable.svg"/>
+<img align="center" alt="chrome-web-store" title="chrome-web-store" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/chrome-web-store.svg"/>
+<img align="center" alt="hashnode-icon" title="hashnode-icon" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/hashnode-icon.svg"/>
+<img align="center" alt="google-ads" title="google-ads" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/google-ads.svg"/>
+<img align="center" alt="google-analytics" title="google-analytics" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/google-analytics.svg"/>
 
 <div> 
   <a href="https://www.linkedin.com/in/flavio-conca/" target="_blank">
