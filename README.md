@@ -132,9 +132,13 @@ annoying problem well. All Manifest V3, all local, no telemetry.
 <img align="center" alt="Datadog" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/datadog-icon.svg"/>
 <img align="center" alt="Snyk" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/snyk.svg"/>
 
+**Browser extensions**<br>
+<img align="center" alt="Chrome Web Store" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/chrome-web-store.svg"/>
+
 **E-commerce & CMS**<br>
 <img align="center" alt="Shopify" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/shopify.svg"/>
 <img align="center" alt="WordPress" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/wordpress-icon.svg"/>
+<img align="center" alt="WooCommerce" height="40" width="40" hspace="10" vspace="6" src="https://devicons.io/devicons/icons/woocommerce-icon.svg"/>
 
 ## Contact
 
