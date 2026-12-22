@@ -18,7 +18,7 @@ with tests, changelogs and documented trade-offs.
   <img align="center" alt="fraconca-python" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"/>
   <img align="center" alt="fraconca-go" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg"/>
   <img align="center" alt="fraconca-figma" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg"/> 
-<img align="center" alt="fraconca-figma" height="50" width="50" margin="10" src="https://devicons.io/devicons/icons/airtable.svg"/> 
+<img align="center" alt="fraconca-figma" height="50" width="50" src="https://devicons.io/devicons/icons/airtable.svg"/> 
   
 </div>
           
