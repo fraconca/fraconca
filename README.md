@@ -31,7 +31,7 @@ with tests, changelogs and documented trade-offs.
   scans a traffic ticket, AI reads the infraction, scores the chances of
   a successful appeal in first or second instance, and drafts the defense
   from the ticket plus details the client provides.
-- **[Lousa](https://generathor.com.br)** Open-source whiteboard tool that integrates mind maps, flowcharts, freehand drawing, and much more.
+- **[Lousa](https://lousa.space)** Open-source whiteboard tool that integrates mind maps, flowcharts, freehand drawing, and much more.
 
 ## Public projects
 
